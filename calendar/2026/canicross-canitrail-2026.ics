@@ -403,6 +403,21 @@ DESCRIPTION:Kategorie: canicross / scooter / bike jöring\nDistanzen: 10 k
 URL:https://vdsv.de/Veranstaltung/vulcanicross/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-03-28-kompas-trail-staza-po-meri-psa-fa2b8c@sandsturm.com
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:KomPAS Trail – Staza po meri psa
+LOCATION:Serbia
+DESCRIPTION:Kategorie: dogs-trail\nDistanzen: 5 km / 11 km\nHund: dedicat
+ ed dog trail races\nStatus: held\nBelgrade-Košutnjak Bike Park. Organise
+ d by Trčanje sa psom\; post-race reporting confirms the event took place
+ .\nWeitere Quelle: https://www.tanjug.rs/beograd/vesti/241107/odrzana-pr
+ va-trka-sa-psima-na-kosutnjaku-ucestvovalo-vise-od-200-pasa-i-vlasnika/v
+ est
+URL:https://mountain-race.rs/trka/kompas-trail-staza-po-meri-psa/2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-03-28-prima-mushing-open-oravsk-h-j-39b3bb@sandsturm.com
 DTSTAMP:20260110T000000Z
 DTSTART;VALUE=DATE:20260328
@@ -536,6 +551,20 @@ DESCRIPTION:Kategorie: canicross / dogs-trail\nDistanz: not published\nHu
  nd: AFSS listed Canicross / Dogtrail\nStatus: held\nOfficial AFSS event 
  in Naturpark Purkersdorf.
 URL:https://afss.at/event/wienerwaldkraxler-dogtrail/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-04-18-canicross-del-titano-3rd-edition-99d018@sandsturm.com
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:Canicross del Titano – 3rd edition
+LOCATION:San Marino
+DESCRIPTION:Kategorie: canicross\nDistanzen: 2.7 km\nHund: dedicated cani
+ cross\nStatus: held\nParco Laiala in Serravalle. Race coverage and a pos
+ t-race report confirm the edition.\nWeitere Quelle: https://giornalesm.c
+ om/sport-san-marino-chiara-capezzone-trionfa-al-3-canicross-del-titano/
+URL:https://giornalesm.com/serravalle-tutto-pronto-per-il-3-canicross-del
+ -titano-domani-18-aprile-la-sfida-al-parco-laiala/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-04-18-pezinsk-baba-2026-29e39b@sandsturm.com
@@ -3164,6 +3193,20 @@ DESCRIPTION:Kategorie: canicross\nDistanz: not published\nHund: FFSLC reg
 URL:https://courses.ffslc.fr/calendar-map
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-22-trail-uewersauer-10k-cani-trail-h-gronn-b295ea@sandsturm.c
+ om
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Trail Uewersauer – 10K Cani Trail H-Gronn
+LOCATION:Luxembourg
+DESCRIPTION:Kategorie: canitrail\nDistanzen: 10 km\nHund: dedicated canit
+ rail\nStatus: held\nHeiderscheid. Timing provider published separate res
+ ults for the 2026 dog race.\nWeitere Quelle: https://www.chiplauf.de/en/
+ events/trail-uewersauer-2026/results
+URL:https://www.chiplauf.de/en/events/trail-uewersauer-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-28-3-kucobski-mid-6a0658@sandsturm.com
 DTSTAMP:20260110T000000Z
 DTSTART;VALUE=DATE:20261128
@@ -3255,6 +3298,21 @@ DESCRIPTION:Kategorie: canicross / bike jöring / scooter\nDistanzen: 1.2
  lished distance\; retained in secondary invitation.\nWeitere Quelle: htt
  ps://www.mushing.cz/race-proposition/default/1361
 URL:https://www.mushing.cz/race-proposition/default/1360
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-northern-howl-cup-dfa9c1@sandsturm.com
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Northern Howl Cup
+LOCATION:Bulgaria
+DESCRIPTION:Kategorie: canicross / bike jöring\nDistanz: not published\nH
+ und: dedicated canicross and bikejoring\nStatus: source-confirmed date\;
+  results not verified\nDrenovo in Kostinbrod municipality. Announced by 
+ Dog Sports Bulgaria\; race completion and distances not independently ve
+ rified.\nWeitere Quelle: https://dogsandcats.bg/kucheta/kanikros-sportyt
+ -kojto-obediniava-choveka-i-kucheto
+URL:https://sportenkalendar.bg/sybitie/northern-howl-cup-26-8548
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-canicross-de-la-c-te-dopale-taples-sur-mer-b5efcd@sandstur

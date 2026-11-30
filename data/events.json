@@ -4,7 +4,7 @@
     "description": "Canicross- und Canitrail-Veranstaltungen mit Schwerpunkt Europa.",
     "generatedAt": "2026-01-10T00:00:00Z",
     "source": "data/Canitrail_Masterkalender_2026_2027.csv",
-    "count": 447,
+    "count": 451,
     "categories": [
       "bike jöring",
       "canicross",
@@ -683,6 +683,27 @@
       "origin": "semantic audit 2026-09-21"
     },
     {
+      "id": "2026-03-28-kompas-trail-staza-po-meri-psa-fa2b8c",
+      "date": "2026-03-28",
+      "dateEnd": null,
+      "country": "Serbia",
+      "event": "KomPAS Trail – Staza po meri psa",
+      "category": [
+        "dogs-trail"
+      ],
+      "distancesKm": [
+        5,
+        11
+      ],
+      "elevationM": [],
+      "dogAccess": "dedicated dog trail races",
+      "status": "held",
+      "notes": "Belgrade-Košutnjak Bike Park. Organised by Trčanje sa psom; post-race reporting confirms the event took place.",
+      "primarySource": "https://mountain-race.rs/trka/kompas-trail-staza-po-meri-psa/2026/",
+      "secondarySource": "https://www.tanjug.rs/beograd/vesti/241107/odrzana-prva-trka-sa-psima-na-kosutnjaku-ucestvovalo-vise-od-200-pasa-i-vlasnika/vest",
+      "origin": "2026 archive verification"
+    },
+    {
       "id": "2026-03-28-prima-mushing-open-oravsk-h-j-39b3bb",
       "date": "2026-03-28",
       "dateEnd": "2026-03-29",
@@ -910,6 +931,26 @@
       "secondarySource": null,
       "origin": "European federation sweep round 2 2026-09-12",
       "distanceText": "not published"
+    },
+    {
+      "id": "2026-04-18-canicross-del-titano-3rd-edition-99d018",
+      "date": "2026-04-18",
+      "dateEnd": null,
+      "country": "San Marino",
+      "event": "Canicross del Titano – 3rd edition",
+      "category": [
+        "canicross"
+      ],
+      "distancesKm": [
+        2.7
+      ],
+      "elevationM": [],
+      "dogAccess": "dedicated canicross",
+      "status": "held",
+      "notes": "Parco Laiala in Serravalle. Race coverage and a post-race report confirm the edition.",
+      "primarySource": "https://giornalesm.com/serravalle-tutto-pronto-per-il-3-canicross-del-titano-domani-18-aprile-la-sfida-al-parco-laiala/",
+      "secondarySource": "https://giornalesm.com/sport-san-marino-chiara-capezzone-trionfa-al-3-canicross-del-titano/",
+      "origin": "2026 archive verification"
     },
     {
       "id": "2026-04-18-pezinsk-baba-2026-29e39b",
@@ -4898,6 +4939,26 @@
       "distanceText": "not published"
     },
     {
+      "id": "2026-11-22-trail-uewersauer-10k-cani-trail-h-gronn-b295ea",
+      "date": "2026-11-22",
+      "dateEnd": null,
+      "country": "Luxembourg",
+      "event": "Trail Uewersauer – 10K Cani Trail H-Gronn",
+      "category": [
+        "canitrail"
+      ],
+      "distancesKm": [
+        10
+      ],
+      "elevationM": [],
+      "dogAccess": "dedicated canitrail",
+      "status": "held",
+      "notes": "Heiderscheid. Timing provider published separate results for the 2026 dog race.",
+      "primarySource": "https://www.chiplauf.de/en/events/trail-uewersauer-2026",
+      "secondarySource": "https://www.chiplauf.de/en/events/trail-uewersauer-2026/results",
+      "origin": "2026 timing verification"
+    },
+    {
       "id": "2026-11-28-3-kucobski-mid-6a0658",
       "date": "2026-11-28",
       "dateEnd": "2026-11-29",
@@ -5026,6 +5087,26 @@
       "primarySource": "https://www.mushing.cz/race-proposition/default/1360",
       "secondarySource": "https://www.mushing.cz/race-proposition/default/1361",
       "origin": "European federation six-sweep review 2026-10-16"
+    },
+    {
+      "id": "2026-11-28-northern-howl-cup-dfa9c1",
+      "date": "2026-11-28",
+      "dateEnd": null,
+      "country": "Bulgaria",
+      "event": "Northern Howl Cup",
+      "category": [
+        "canicross",
+        "bike jöring"
+      ],
+      "distancesKm": [],
+      "elevationM": [],
+      "dogAccess": "dedicated canicross and bikejoring",
+      "status": "source-confirmed date; results not verified",
+      "notes": "Drenovo in Kostinbrod municipality. Announced by Dog Sports Bulgaria; race completion and distances not independently verified.",
+      "primarySource": "https://sportenkalendar.bg/sybitie/northern-howl-cup-26-8548",
+      "secondarySource": "https://dogsandcats.bg/kucheta/kanikros-sportyt-kojto-obediniava-choveka-i-kucheto",
+      "origin": "2026 announcement verification",
+      "distanceText": "not published"
     },
     {
       "id": "2026-11-29-canicross-de-la-c-te-dopale-taples-sur-mer-b5efcd",
