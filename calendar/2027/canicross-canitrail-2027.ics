@@ -652,9 +652,11 @@ DTEND;VALUE=DATE:20270207
 SUMMARY:Ultra Trail des Fontaines – Canitrail
 LOCATION:France
 DESCRIPTION:Kategorie: canitrail\nDistanzen: 14 km\nHöhenmeter: 470 hm\nH
- und: dedicated canitrail\nStatus: source-confirmed 2027\nOfficial organi
- ser confirms 14 km / 470 m+ Canitrail\, dog water points and minimum dog
-  age of 24 months.
+ und: dedicated canitrail\nStatus: source-confirmed 2027\nVillage du Trai
+ l in Le Montat (Lot). Dedicated 14 km Canitrail with dog water points an
+ d minimum dog age of 24 months. Start time to be confirmed: organiser li
+ sts 14:00 and FFSLC lists 15:00.\nWeitere Quelle: https://courses.ffslc.
+ fr/event-fiche/1307
 URL:https://www.utdf.fr/courses/canitrail-lot
 END:VEVENT
 BEGIN:VEVENT
@@ -1398,6 +1400,21 @@ DESCRIPTION:Kategorie: canicross / dog friendly trail\nDistanzen: 10 km /
  with a separate dog start\; 5 km excluded here.
 URL:https://www.wilddeerevents.co.uk/e/grasmere-wild-trail-runs-2027-1449
  3
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-la-canicreusoise-3e-dition-6fde81@sandsturm.com
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Canicreusoise – 3e édition
+LOCATION:France
+DESCRIPTION:Kategorie: canicross / canitrail / bike jöring / scooter\nDis
+ tanzen: 3 km / 5.3 km / 12.5 km\nHund: dedicated FFSLC dog-sport races\n
+ Status: source-confirmed 2027\nBlessac (Creuse). Saturday: 3 km canicros
+ s and 12.5 km canitrail (300 m D+). Sunday: 5.3 km canicross\, bikejorin
+ g and dogscooter according to the registration table. Canitrail start ti
+ me differs between the registration table and provisional programme.
+URL:https://courses.ffslc.fr/event-fiche/1222
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-maverick-hampshire-trail-2027-46bed8@sandsturm.com

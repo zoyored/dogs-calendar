@@ -4,7 +4,7 @@
     "description": "Canicross- und Canitrail-Veranstaltungen mit Schwerpunkt Europa.",
     "generatedAt": "2026-01-10T00:00:00Z",
     "source": "data/Canitrail_Masterkalender_2026_2027.csv",
-    "count": 441,
+    "count": 442,
     "categories": [
       "bike jöring",
       "canicross",
@@ -6563,9 +6563,9 @@
       ],
       "dogAccess": "dedicated canitrail",
       "status": "source-confirmed 2027",
-      "notes": "Official organiser confirms 14 km / 470 m+ Canitrail, dog water points and minimum dog age of 24 months.",
+      "notes": "Village du Trail in Le Montat (Lot). Dedicated 14 km Canitrail with dog water points and minimum dog age of 24 months. Start time to be confirmed: organiser lists 14:00 and FFSLC lists 15:00.",
       "primarySource": "https://www.utdf.fr/courses/canitrail-lot",
-      "secondarySource": null,
+      "secondarySource": "https://courses.ffslc.fr/event-fiche/1307",
       "origin": "UTMB discovery sweep 2026-09-21"
     },
     {
@@ -7728,6 +7728,31 @@
       "primarySource": "https://www.wilddeerevents.co.uk/e/grasmere-wild-trail-runs-2027-14493",
       "secondarySource": null,
       "origin": "web verification 2026-09-12"
+    },
+    {
+      "id": "2027-03-20-la-canicreusoise-3e-dition-6fde81",
+      "date": "2027-03-20",
+      "dateEnd": "2027-03-21",
+      "country": "France",
+      "event": "La Canicreusoise – 3e édition",
+      "category": [
+        "canicross",
+        "canitrail",
+        "bike jöring",
+        "scooter"
+      ],
+      "distancesKm": [
+        3,
+        5.3,
+        12.5
+      ],
+      "elevationM": [],
+      "dogAccess": "dedicated FFSLC dog-sport races",
+      "status": "source-confirmed 2027",
+      "notes": "Blessac (Creuse). Saturday: 3 km canicross and 12.5 km canitrail (300 m D+). Sunday: 5.3 km canicross, bikejoring and dogscooter according to the registration table. Canitrail start time differs between the registration table and provisional programme.",
+      "primarySource": "https://courses.ffslc.fr/event-fiche/1222",
+      "secondarySource": null,
+      "origin": "FFSLC event detail verified 2026-11-30"
     },
     {
       "id": "2027-03-20-maverick-hampshire-trail-2027-46bed8",
