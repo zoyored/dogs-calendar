@@ -2986,6 +2986,19 @@ DESCRIPTION:Kategorie: canicross\nDistanzen: 6 km\nHund: VDSV dryland rac
 URL:https://vdsv.de/kalender/82/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-15-4o-canicross-espa-o-animal-428cb2@sandsturm.com
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:4o Canicross Espaço Animal
+LOCATION:Portugal
+DESCRIPTION:Kategorie: canicross / bike jöring\nDistanz: not published\nH
+ und: dedicated dryland dog-sport classes\nStatus: held\nTorres Vedras (L
+ isboa). Cup stage 1. Published Canicross and Bikejoring results.\nWeiter
+ e Quelle: https://acorrer.pt/trofeus/61/info
+URL:https://acorrer.pt/eventos/4-canicross-espaco-animal
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-15-canicross-genendijk-eb401e@sandsturm.com
 DTSTAMP:20260110T000000Z
 DTSTART;VALUE=DATE:20261115

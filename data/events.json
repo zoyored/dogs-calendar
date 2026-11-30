@@ -4,7 +4,7 @@
     "description": "Canicross- und Canitrail-Veranstaltungen mit Schwerpunkt Europa.",
     "generatedAt": "2026-01-10T00:00:00Z",
     "source": "data/Canitrail_Masterkalender_2026_2027.csv",
-    "count": 442,
+    "count": 447,
     "categories": [
       "bike jöring",
       "canicross",
@@ -4644,6 +4644,26 @@
       "origin": "web verification 2026-10-05"
     },
     {
+      "id": "2026-11-15-4o-canicross-espa-o-animal-428cb2",
+      "date": "2026-11-15",
+      "dateEnd": null,
+      "country": "Portugal",
+      "event": "4o Canicross Espaço Animal",
+      "category": [
+        "canicross",
+        "bike jöring"
+      ],
+      "distancesKm": [],
+      "elevationM": [],
+      "dogAccess": "dedicated dryland dog-sport classes",
+      "status": "held",
+      "notes": "Torres Vedras (Lisboa). Cup stage 1. Published Canicross and Bikejoring results.",
+      "primarySource": "https://acorrer.pt/eventos/4-canicross-espaco-animal",
+      "secondarySource": "https://acorrer.pt/trofeus/61/info",
+      "origin": "Acorrer cup and event verification 2026-11-30",
+      "distanceText": "not published"
+    },
+    {
       "id": "2026-11-15-canicross-genendijk-eb401e",
       "date": "2026-11-15",
       "dateEnd": null,
@@ -5771,6 +5791,28 @@
       "primarySource": "https://www.wilddeerevents.co.uk/e/yorkshire-trail-runs-2027-harewood-house-14484",
       "secondarySource": null,
       "origin": "web verification 2026-09-12"
+    },
+    {
+      "id": "2027-01-10-1o-canicross-piranhas-do-alqueva-d9e9a8",
+      "date": "2027-01-10",
+      "dateEnd": null,
+      "country": "Portugal",
+      "event": "1o Canicross Piranhas do Alqueva",
+      "category": [
+        "canicross",
+        "bike jöring",
+        "scooter"
+      ],
+      "distancesKm": [
+        4.8
+      ],
+      "elevationM": [],
+      "dogAccess": "dedicated dryland dog-sport classes",
+      "status": "source-confirmed 2027",
+      "notes": "Herdade do Esporão in Reguengos de Monsaraz (Évora). Cup stage 2. Approximate adult course distance; final distance pending.",
+      "primarySource": "https://acorrer.pt/eventos/1-canicross-piranhas-do-alqueva",
+      "secondarySource": "https://acorrer.pt/trofeus/61/info",
+      "origin": "Acorrer cup and event verification 2026-11-30"
     },
     {
       "id": "2027-01-10-8-canicross-agrileisuretime-terraia-spoleto-b2306e",
@@ -6940,6 +6982,28 @@
       "distanceText": "not published"
     },
     {
+      "id": "2027-02-14-1o-mushing-mundo-al-o-438931",
+      "date": "2027-02-14",
+      "dateEnd": null,
+      "country": "Portugal",
+      "event": "1o Mushing Mundo Alão",
+      "category": [
+        "canicross",
+        "bike jöring",
+        "scooter"
+      ],
+      "distancesKm": [
+        5
+      ],
+      "elevationM": [],
+      "dogAccess": "dedicated dryland dog-sport classes",
+      "status": "source-confirmed 2027",
+      "notes": "Parque Desportivo de Cheganças in Alenquer (Lisboa). Cup stage 3. The adult course distance in the rules is provisional.",
+      "primarySource": "https://acorrer.pt/eventos/1-mushing-mundo-alao",
+      "secondarySource": "https://acorrer.pt/trofeus/61/info",
+      "origin": "Acorrer cup and event verification 2026-11-30"
+    },
+    {
       "id": "2027-02-14-canitrail-tour-du-faucon-0a57b7",
       "date": "2027-02-14",
       "dateEnd": null,
@@ -7113,6 +7177,28 @@
       "secondarySource": null,
       "origin": "WSA calendar sweep 2026-10-05",
       "distanceText": "not published"
+    },
+    {
+      "id": "2027-02-27-2o-canicross-de-almoster-db6df6",
+      "date": "2027-02-27",
+      "dateEnd": "2027-02-28",
+      "country": "Portugal",
+      "event": "2o Canicross de Almoster",
+      "category": [
+        "canicross",
+        "bike jöring",
+        "scooter"
+      ],
+      "distancesKm": [
+        5
+      ],
+      "elevationM": [],
+      "dogAccess": "dedicated dryland dog-sport classes",
+      "status": "source-confirmed 2027",
+      "notes": "Alforzemel in Almoster (Santarém). Cup stage 4. Individual event listing specifies both days. Approximate adult course distance; final distance pending.",
+      "primarySource": "https://acorrer.pt/eventos/2-canicross-de-almoster",
+      "secondarySource": "https://acorrer.pt/trofeus/61/info",
+      "origin": "Acorrer cup and event verification 2026-11-30"
     },
     {
       "id": "2027-02-27-crossdog-on-the-beach-fb8d9b",
@@ -7506,6 +7592,27 @@
       "primarySource": "https://lakelandpaws.com/grizedale-growl-tour-de-grizedale/",
       "secondarySource": "https://www.sientries.co.uk/event.php?elid=Y&event_id=17822",
       "origin": "web verification 2026-09-12"
+    },
+    {
+      "id": "2027-03-13-4o-canicross-rota-da-castanha-sernancelhe-90ecd3",
+      "date": "2027-03-13",
+      "dateEnd": null,
+      "country": "Portugal",
+      "event": "4o Canicross Rota da Castanha – Sernancelhe",
+      "category": [
+        "canicross",
+        "bike jöring",
+        "scooter"
+      ],
+      "distancesKm": [],
+      "elevationM": [],
+      "dogAccess": "dedicated dryland dog-sport classes",
+      "status": "source-confirmed 2027",
+      "notes": "Sernancelhe (Viseu). Cup stage 5. Distance not verified; registration page listed as closed at verification.",
+      "primarySource": "https://acorrer.pt/eventos/4500",
+      "secondarySource": "https://acorrer.pt/trofeus/61/info",
+      "origin": "Acorrer cup and event verification 2026-11-30",
+      "distanceText": "not published"
     },
     {
       "id": "2027-03-13-7-internationales-schlittenhundewagenrennen-apenburg-29fee3",

@@ -124,6 +124,20 @@ URL:https://www.wilddeerevents.co.uk/e/yorkshire-trail-runs-2027-harewood
  -house-14484
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-10-1o-canicross-piranhas-do-alqueva-d9e9a8@sandsturm.com
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:1o Canicross Piranhas do Alqueva
+LOCATION:Portugal
+DESCRIPTION:Kategorie: canicross / bike jöring / scooter\nDistanzen: 4.8 
+ km\nHund: dedicated dryland dog-sport classes\nStatus: source-confirmed 
+ 2027\nHerdade do Esporão in Reguengos de Monsaraz (Évora). Cup stage 2. 
+ Approximate adult course distance\; final distance pending.\nWeitere Que
+ lle: https://acorrer.pt/trofeus/61/info
+URL:https://acorrer.pt/eventos/1-canicross-piranhas-do-alqueva
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-10-8-canicross-agrileisuretime-terraia-spoleto-b2306e@sandstu
  rm.com
 DTSTAMP:20260110T000000Z
@@ -896,6 +910,20 @@ DESCRIPTION:Kategorie: canicross\nDistanz: not published\nHund: FFSLC can
 URL:https://courses.ffslc.fr/calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-14-1o-mushing-mundo-al-o-438931@sandsturm.com
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:1o Mushing Mundo Alão
+LOCATION:Portugal
+DESCRIPTION:Kategorie: canicross / bike jöring / scooter\nDistanzen: 5 km
+ \nHund: dedicated dryland dog-sport classes\nStatus: source-confirmed 20
+ 27\nParque Desportivo de Cheganças in Alenquer (Lisboa). Cup stage 3. Th
+ e adult course distance in the rules is provisional.\nWeitere Quelle: ht
+ tps://acorrer.pt/trofeus/61/info
+URL:https://acorrer.pt/eventos/1-mushing-mundo-alao
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-14-canitrail-tour-du-faucon-0a57b7@sandsturm.com
 DTSTAMP:20260110T000000Z
 DTSTART;VALUE=DATE:20270214
@@ -1013,6 +1041,20 @@ DESCRIPTION:Kategorie: sledge\nDistanz: not published\nHund: WSA on-snow
   calendar confirms the Long Distance World Championships in Strömsund on
   25–28 February 2027\; further event details remain to be published.
 URL:https://www.wsa-sleddog.com/en/events
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-2o-canicross-de-almoster-db6df6@sandsturm.com
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:2o Canicross de Almoster
+LOCATION:Portugal
+DESCRIPTION:Kategorie: canicross / bike jöring / scooter\nDistanzen: 5 km
+ \nHund: dedicated dryland dog-sport classes\nStatus: source-confirmed 20
+ 27\nAlforzemel in Almoster (Santarém). Cup stage 4. Individual event lis
+ ting specifies both days. Approximate adult course distance\; final dist
+ ance pending.\nWeitere Quelle: https://acorrer.pt/trofeus/61/info
+URL:https://acorrer.pt/eventos/2-canicross-de-almoster
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-crossdog-on-the-beach-fb8d9b@sandsturm.com
@@ -1254,6 +1296,21 @@ DESCRIPTION:Kategorie: canicross\nDistanzen: 12 km / 22 km\nHund: dedicat
   12 km and 22 km / half-marathon canicross options.\nWeitere Quelle: htt
  ps://www.sientries.co.uk/event.php?elid=Y&event_id=17822
 URL:https://lakelandpaws.com/grizedale-growl-tour-de-grizedale/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-13-4o-canicross-rota-da-castanha-sernancelhe-90ecd3@sandsturm
+ .com
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:4o Canicross Rota da Castanha – Sernancelhe
+LOCATION:Portugal
+DESCRIPTION:Kategorie: canicross / bike jöring / scooter\nDistanz: not pu
+ blished\nHund: dedicated dryland dog-sport classes\nStatus: source-confi
+ rmed 2027\nSernancelhe (Viseu). Cup stage 5. Distance not verified\; reg
+ istration page listed as closed at verification.\nWeitere Quelle: https:
+ //acorrer.pt/trofeus/61/info
+URL:https://acorrer.pt/eventos/4500
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-7-internationales-schlittenhundewagenrennen-apenburg-29fee
