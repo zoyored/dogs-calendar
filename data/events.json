@@ -5540,12 +5540,12 @@
       "distancesKm": [],
       "elevationM": [],
       "dogAccess": "dedicated dryland dog-sport classes",
-      "status": "source-confirmed date; current race details pending",
-      "notes": "Organizer: Zughundesport Schweiz (formerly Dog Cart Thurgau). Venue: Asperhof, Thalheim an der Thur. Official 2026 overview confirms 12-13 December and Swiss championship in rig classes. Linked regulations list CaniX Run, Bike, Dogscooter and dryland rigs, but retain a 23 November 2025 entry deadline. Current distances and entry deadline therefore remain unconfirmed; do not reuse previous-edition figures. Swiss championship designation applies to rig classes, not automatically to Canicross.",
+      "status": "source-confirmed date; registration open",
+      "notes": "Organizer: Zughundesport Schweiz (formerly Dog Cart Thurgau). New venue: near the sports hall by the main road in Thalheim an der Thur; directions pending. The organizer reports a redesigned course with distances differing by about 100–200 m from the previous routes. CaniX Run long was listed at about 9 km before rerouting. Swiss championship applies to dryland rig classes. SPOFERAN lists 6 December 2026 as the registration deadline.",
       "primarySource": "https://zughundesport-schweiz.ch/page7.html",
-      "secondarySource": "https://zughundesport-schweiz.ch/assets/files/Ausschreibung-SM.pdf",
-      "origin": "Official organiser review; user-requested admission 2026-11-04",
-      "distanceText": "not published"
+      "secondarySource": "https://my.raceresult.com/412783/registration",
+      "origin": "Organizer update and 2026 registration review 2026-12-01",
+      "distanceText": "Approx. 4.5 / 9 km (short / long routes before rerouting)"
     },
     {
       "id": "2026-12-13-canicross-ireland-2026-27-event-4-fa21d8",
