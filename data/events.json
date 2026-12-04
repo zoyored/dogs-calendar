@@ -4,7 +4,7 @@
     "description": "Canicross- und Canitrail-Veranstaltungen mit Schwerpunkt Europa.",
     "generatedAt": "2026-01-10T00:00:00Z",
     "source": "data/Canitrail_Masterkalender_2026_2027.csv",
-    "count": 451,
+    "count": 452,
     "categories": [
       "bike jöring",
       "canicross",
@@ -5762,6 +5762,27 @@
       "secondarySource": null,
       "origin": "source-master sweep round 2 2026-09-14",
       "distanceText": "not published"
+    },
+    {
+      "id": "2027-01-03-neujahrs-canicrosslauf-dormagen-159c05",
+      "date": "2027-01-03",
+      "dateEnd": null,
+      "country": "Germany",
+      "event": "Neujahrs-Canicrosslauf Dormagen",
+      "category": [
+        "canicross"
+      ],
+      "distancesKm": [
+        2,
+        5
+      ],
+      "elevationM": [],
+      "dogAccess": "open Canicross fun runs; separate DVG competition classes",
+      "status": "source-confirmed 2027",
+      "notes": "Organizer: Hundefreunde Dormagen 1977 e.V. Fun runs in Knechtstedener Wald (2 and 5 km): check-in from 13:30, starts from 14:00, register by 21 December 2026 at ths@hundefreunde-dormagen.de. EUR 10 first start, EUR 5 second start. The DVG lists a same-day short/long Canicross, Bikejöring and Scooter tournament at FC Delhoven, Walter-Reuber-Weg 5, with O.M.A. registration.",
+      "primarySource": "https://www.dvg-hundesport.de/home/sportarten/turnierhundsport/termine.8a8181bf1dfce6f4011dfd0eacf600d3.de.html",
+      "secondarySource": "https://dev.hundesportkalender.de/oma/home.nsf/Termine_THS.xsp",
+      "origin": "Organizer flyer and DVG/O.M.A. calendar check 2026-12-04"
     },
     {
       "id": "2027-01-08-int-schlittenhunderennen-auf-der-postalm-2027-36a7ca",

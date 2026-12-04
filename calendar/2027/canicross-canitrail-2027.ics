@@ -48,6 +48,25 @@ DESCRIPTION:Kategorie: canicross\nDistanz: not published\nHund: dedicated
 URL:https://lakelandpaws.com/events/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-03-neujahrs-canicrosslauf-dormagen-159c05@sandsturm.com
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Neujahrs-Canicrosslauf Dormagen
+LOCATION:Germany
+DESCRIPTION:Kategorie: canicross\nDistanzen: 2 km / 5 km\nHund: open Cani
+ cross fun runs\; separate DVG competition classes\nStatus: source-confir
+ med 2027\nOrganizer: Hundefreunde Dormagen 1977 e.V. Fun runs in Knechts
+ tedener Wald (2 and 5 km): check-in from 13:30\, starts from 14:00\, reg
+ ister by 21 December 2026 at ths@hundefreunde-dormagen.de. EUR 10 first 
+ start\, EUR 5 second start. The DVG lists a same-day short/long Canicros
+ s\, Bikejöring and Scooter tournament at FC Delhoven\, Walter-Reuber-Weg
+  5\, with O.M.A. registration.\nWeitere Quelle: https://dev.hundesportka
+ lender.de/oma/home.nsf/Termine_THS.xsp
+URL:https://www.dvg-hundesport.de/home/sportarten/turnierhundsport/termin
+ e.8a8181bf1dfce6f4011dfd0eacf600d3.de.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-08-int-schlittenhunderennen-auf-der-postalm-2027-36a7ca@sands
  turm.com
 DTSTAMP:20260110T000000Z
